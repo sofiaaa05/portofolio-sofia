@@ -8,7 +8,7 @@ import gameImg from "../assets/images/game.webp";
 import islamiImg from "../assets/images/islami.webp";
 import bpmnImg from "../assets/images/bpmn.webp";
 import poldaImg from "../assets/images/polda.webp";
-import otakImg from "../assets/images/polda.webp";
+import otakImg from "../assets/images/otak.jpg";
 import stupenImg from "../assets/images/stupen.webp";
 import healthappImg from "../assets/images/healthapp.webp";
 
