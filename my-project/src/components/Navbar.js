@@ -8,8 +8,9 @@ const Navbar = () => {
     { name: "About", href: "#about" },
     { name: "Skills", href: "#skills" },
     { name: "Portfolio", href: "#portfolio" },
-    { name: "Contact", href: "#contact" },
     { name: "Achievement", href: "#achievement" },
+    { name: "Organizations", href: "#organizations" },
+    { name: "Contact", href: "#contact" },
   ];
 
   return React.createElement(

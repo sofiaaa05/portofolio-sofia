@@ -15,7 +15,7 @@ function AchievementSection() {
     },
     {
        image: essay2Img,
-      title: "1st Place Winner of the National Essay Competition held by the Pharmacy Student Association of Universitas Medika Suherman 2025",
+      title: "1st Place Winner of the National Essay Competition 2025",
       desc: "Essay Competition in the digital healthcare category with the essay titled “MomsWatch: Inovasi Jam Tangan Pintar Sebagai Pencegahan Stunting Pada Ibu Hamil Berbasis AIoT Terintegrasi Program Pemerintah Guna Menurunkan Stunting di Indonesia,” organized by the Pharmacy Student Association of Universitas Medika Suherman",
       tag: "Achievement",
       bg: "bg-purple-100",

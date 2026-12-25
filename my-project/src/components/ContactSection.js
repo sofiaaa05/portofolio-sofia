@@ -63,30 +63,6 @@ function ContactSection() {
                   )
                 ]
               ),
-              
-              // Phone
-              React.createElement(
-                "div",
-                { className: "flex flex-col items-center gap-3 text-center", key: "phone" },
-                [
-                  React.createElement("img", { 
-                    src: phoneIcon, 
-                    alt: "Phone", 
-                    className: "w-8 h-8",
-                    key: "icon2" 
-                  }),
-                  React.createElement("span", { key: "label2", className: "text-sm text-gray-600", style: { fontFamily: 'Poppins, sans-serif' } }, "WhatsApp"),
-                  React.createElement(
-                    "a",
-                    { 
-                      key: "phone-link",
-                      href: "https://wa.me/6285708959489?text=Halo%20Sofia%20Nugraheni",
-                      target: "_blank",
-                      rel: "noopener noreferrer",
-                      className: "text-[#7755FF] font-semibold hover:opacity-80 transition",
-                      style: { fontFamily: 'Poppins, sans-serif' }
-                    },
-                    "+62 857-0895-9489"
                   )
                 ]
               )

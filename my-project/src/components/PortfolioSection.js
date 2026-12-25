@@ -2,18 +2,24 @@ import React from "react";
 import travelImg from "../assets/images/travel.webp";
 import lumpurImg from "../assets/images/lumpur.webp";
 import feminoorieImg from "../assets/images/feminoorie.webp";
-import adminImg from "../assets/images/admin.png"
-import smartwatchImg from "../assets/images/smartwatch.webp"
-import bimbelImg from "../assets/images/bimbel.webp";
+import adminImg from "../assets/images/admin.png";
+import smartwatchImg from "../assets/images/smartwatch.webp";
 import gameImg from "../assets/images/game.webp";
 import islamiImg from "../assets/images/islami.webp";
 import bpmnImg from "../assets/images/bpmn.webp";
 import poldaImg from "../assets/images/polda.webp";
+import otakImg from "../assets/images/polda.webp";
 import stupenImg from "../assets/images/stupen.webp";
 import healthappImg from "../assets/images/healthapp.webp";
 
 function PortfolioSection() {
   const portfolios = [
+    {
+      image: otakImg,
+      title: "UI/UX Designer",
+      desc: "Designed a mobile app as a high-fidelity Figma prototype. Responsibilities included user needs analysis, user flow, wireframes, and a complete design system, with iterative revisions based on mentor feedback.",
+      bg: "bg-purple-100",
+    },
      {
       image: poldaImg,
       title: "IT Division Intern at Kepolisian Daerah Jawa Timur",
@@ -81,14 +87,6 @@ function PortfolioSection() {
       tag: "Website",
       link: "https://saleema-tour.vercel.app/",
       bg: "bg-purple-100",
-    },
-    {
-      image: bimbelImg,
-      title: "Website Sasana Cendekia",
-      desc: "Sasana Cendekia is a website designed to digitize tutoring services in the Jombang region of East Java using Wix.com",
-      tag: "Website",
-      link: "https://desy23302.wixsite.com/portofoliosofia",
-      bg: "bg-pink-100",
     },
     {
       image: gameImg,

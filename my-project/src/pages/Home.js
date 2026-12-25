@@ -8,6 +8,7 @@ import PortfolioSection from '../components/PortfolioSection';
 import AchievementSection from '../components/AchievementSection';
 import ContactSection from '../components/ContactSection';
 import Footer from '../components/Footer';
+import InvolvementSection from '../components/InvolvementSection';
 
 function Home() {
   return (
@@ -18,6 +19,7 @@ function Home() {
       <SkillsSection />
       <PortfolioSection />
       <AchievementSection />
+      <InvolvementSection />
       <ContactSection />
       <Footer />
     </div>
