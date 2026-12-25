@@ -16,8 +16,9 @@ function PortfolioSection() {
   const portfolios = [
     {
       image: otakImg,
-      title: "UI/UX Designer",
+      title: "UI/UX Designer Intern at PT Otak Kanan",
       desc: "Designed a mobile app as a high-fidelity Figma prototype. Responsibilities included user needs analysis, user flow, wireframes, and a complete design system, with iterative revisions based on mentor feedback.",
+      tag: "Internship",
       bg: "bg-purple-100",
     },
      {
